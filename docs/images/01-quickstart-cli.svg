@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-label="sysmanual interactive CLI walkthrough">
+  <rect width="880" height="450" rx="12" fill="#0d1117"/>
+  <rect width="880" height="38" rx="12" fill="#161b22"/>
+  <rect y="26" width="880" height="12" fill="#161b22"/>
+  <circle cx="22" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#27c93f"/>
+  <text x="440" y="24" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Terminal — sysmanual</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+    <text x="26" y="70" fill="#58a6ff">$</text>
+    <text x="44" y="70" fill="#f0f6fc" font-weight="600">sysmanual</text>
+
+    <text x="26" y="102" fill="#3fb950">?</text>
+    <text x="44" y="102" fill="#c9d1d9">Select a project (or add a new one):</text>
+    <text x="355" y="102" fill="#58a6ff">my-app</text>
+
+    <text x="26" y="130" fill="#8b949e">Scanning local:/path/to/my-app ...</text>
+    <text x="26" y="152" fill="#8b949e">Scanned 12 file(s), found 6 feature clue(s) (redactions: 1).</text>
+    <text x="26" y="174" fill="#3fb950">Index saved (auto, no AI): projects/my-app/index.json (2 module(s), 4 feature(s)).</text>
+
+    <text x="26" y="208" fill="#3fb950">?</text>
+    <text x="44" y="208" fill="#c9d1d9">Select the feature / function to document:</text>
+
+    <rect x="22" y="218" width="600" height="24" rx="4" fill="#1f6feb" fill-opacity="0.22"/>
+    <text x="32" y="235" fill="#58a6ff" font-weight="600">&gt; Orders -&gt; Create Order (POST /orders, createOrder())</text>
+    <text x="32" y="258" fill="#8b949e">  Authentication -&gt; User Login (POST /login)</text>
+    <text x="32" y="280" fill="#8b949e">  Orders -&gt; Approve Order (POST /orders/:id/approve)</text>
+    <text x="32" y="302" fill="#8b949e">  Orders -&gt; View Orders (GET /orders)</text>
+    <text x="32" y="324" fill="#8b949e">  Orders -&gt; [All features in Orders]</text>
+
+    <text x="26" y="358" fill="#3fb950">?</text>
+    <text x="44" y="358" fill="#c9d1d9">Target user role:</text>
+    <text x="192" y="358" fill="#58a6ff">Staff</text>
+
+    <text x="26" y="382" fill="#3fb950">?</text>
+    <text x="44" y="382" fill="#c9d1d9">Output language:</text>
+    <text x="184" y="382" fill="#58a6ff">English (en)</text>
+
+    <text x="26" y="406" fill="#3fb950">?</text>
+    <text x="44" y="406" fill="#c9d1d9">Generation mode:</text>
+    <text x="184" y="406" fill="#58a6ff">Bundle file (no API key needed)</text>
+
+    <text x="26" y="432" fill="#3fb950">Bundle written: /path/to/my-app/.sysmanual/bundle-orders-create-order-staff-en.md</text>
+  </g>
+</svg>
