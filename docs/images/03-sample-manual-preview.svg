@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" role="img" aria-label="Preview of generated editable docx manual with screenshot placeholders and developer Word comments">
+  <rect width="880" height="470" rx="12" fill="#e9ecef"/>
+
+  <!-- Word Page -->
+  <rect x="34" y="24" width="582" height="422" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+
+  <text x="66" y="66" fill="#101828" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Create New Order</text>
+
+  <!-- Metadata Table -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12">
+    <rect x="66" y="84" width="146" height="26" fill="#f2f4f7" stroke="#d0d5dd"/>
+    <rect x="212" y="84" width="372" height="26" fill="#ffffff" stroke="#d0d5dd"/>
+    <text x="76" y="101" fill="#344054" font-weight="600">System</text>
+    <text x="224" y="101" fill="#101828">My App</text>
+
+    <rect x="66" y="110" width="146" height="26" fill="#f2f4f7" stroke="#d0d5dd"/>
+    <rect x="212" y="110" width="372" height="26" fill="#ffffff" stroke="#d0d5dd"/>
+    <text x="76" y="127" fill="#344054" font-weight="600">Module / Flow</text>
+    <text x="224" y="127" fill="#101828">Orders / Create Order</text>
+
+    <rect x="66" y="136" width="146" height="26" fill="#f2f4f7" stroke="#d0d5dd"/>
+    <rect x="212" y="136" width="372" height="26" fill="#ffffff" stroke="#d0d5dd"/>
+    <text x="76" y="153" fill="#344054" font-weight="600">User Role</text>
+    <text x="224" y="153" fill="#101828">Staff</text>
+  </g>
+
+  <!-- Purpose -->
+  <text x="66" y="192" fill="#1d2939" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Purpose</text>
+  <text x="66" y="212" fill="#101828" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">Record and submit a new customer order.</text>
+
+  <!-- Steps -->
+  <text x="66" y="242" fill="#1d2939" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Steps</text>
+
+  <text x="66" y="264" fill="#101828" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    <tspan font-weight="700">Step 1: </tspan>Open the Orders menu and select New Order.
+  </text>
+
+  <rect x="110" y="274" width="272" height="20" rx="3" fill="#fef3c7"/>
+  <text x="66" y="289" fill="#101828" font-family="Segoe UI, Arial, sans-serif" font-size="12.5">
+    <tspan font-weight="700">Step 2: </tspan>Fill in customer details and click Submit.
+  </text>
+
+  <!-- Screenshot Placeholder Box -->
+  <rect x="66" y="304" width="518" height="58" rx="4" fill="#f9fafb" stroke="#98a2b3" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="325" y="329" text-anchor="middle" fill="#475467" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">[Screenshot: New Order form]</text>
+  <text x="325" y="348" text-anchor="middle" fill="#667085" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-style="italic">Paste the actual screenshot here (delete this box once inserted).</text>
+
+  <!-- Expected Result -->
+  <text x="66" y="388" fill="#1d2939" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Expected Result</text>
+  <rect x="66" y="398" width="518" height="32" rx="3" fill="#ecfdf3" stroke="#abefc6"/>
+  <rect x="66" y="398" width="5" height="32" rx="1" fill="#12b76a"/>
+  <text x="80" y="418" fill="#065f46" font-family="Segoe UI, Arial, sans-serif" font-size="12">The new order appears in the Orders list with status Submitted.</text>
+
+  <!-- Comment Connector -->
+  <line x1="386" y1="284" x2="636" y2="284" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- Word Comment Bubble -->
+  <rect x="636" y="236" width="214" height="104" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+  <circle cx="658" cy="260" r="12" fill="#f59e0b"/>
+  <text x="658" y="264" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700">DEV</text>
+  <text x="678" y="258" fill="#92400e" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">Developer Note</text>
+  <text x="678" y="272" fill="#b45309" font-family="Segoe UI, Arial, sans-serif" font-size="10">Word comment</text>
+  <text x="650" y="297" fill="#78350f" font-family="Segoe UI, Arial, sans-serif" font-size="11">Returns HTTP 422 if required</text>
+  <text x="650" y="313" fill="#78350f" font-family="Segoe UI, Arial, sans-serif" font-size="11">fields are empty. Kept out of</text>
+  <text x="650" y="329" fill="#78350f" font-family="Segoe UI, Arial, sans-serif" font-size="11">end-user steps automatically.</text>
+
+  <!-- Note on title comment -->
+  <rect x="636" y="64" width="214" height="68" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="650" y="88" fill="#92400e" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">Max 3 placeholders / flow</text>
+  <text x="650" y="106" fill="#78350f" font-family="Segoe UI, Arial, sans-serif" font-size="11">Extra screenshot boxes are</text>
+  <text x="650" y="121" fill="#78350f" font-family="Segoe UI, Arial, sans-serif" font-size="11">trimmed on build.</text>
+</svg>
