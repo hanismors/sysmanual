@@ -1,0 +1,9 @@
+node_modules/
+dist/
+projects/
+*.docx
+.env
+.env.*
+*.log
+*.pem
+*.key
